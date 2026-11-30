@@ -1,0 +1,5 @@
+START
+FOR i←2 to 10 step 2
+PRINT i 
+END FOR
+END
